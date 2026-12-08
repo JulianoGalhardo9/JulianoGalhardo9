@@ -14,8 +14,6 @@ No front-end, uso React para criar interfaces simples, responsivas e integradas 
 
 Inglês intermediário | Espanhol intermediário
 
----
-
 ## 🚀 Projetos em Destaque
 
 >**[AWS Lab Platform | Arquitetura de Microsserviços Multimodelo](https://github.com/JulianoGalhardo9/aws-lab-platform)**
@@ -35,8 +33,6 @@ Inglês intermediário | Espanhol intermediário
 > **`.NET 9` `Worker Services` `Angular 18` `Docker` `MariaDB` `RxJS`**
 >
 > Monitor de arbitragem em tempo real para rastrear discrepâncias de preço entre múltiplas exchanges. Utiliza **Worker Services para processamento paralelo de baixa latência**, algoritmos otimizados para **cálculo de spread** e infraestrutura escalável via **Docker Compose**. Foco em alta disponibilidade e consumo intensivo de APIs.
-
----
 
 ## 💻 Tecnologias
 
@@ -62,8 +58,6 @@ Inglês intermediário | Espanhol intermediário
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
----
-
 ## 🌐 Contato
 
 <p>
@@ -74,8 +68,6 @@ Inglês intermediário | Espanhol intermediário
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
 </p>
-
----
 
 ## 📊 GitHub Stats
 
