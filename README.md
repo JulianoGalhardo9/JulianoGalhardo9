@@ -38,28 +38,6 @@ Inglês intermediário | Espanhol intermediário
 
 ---
 
-## 🎓 Projetos de Estudo
-
-> **[MicroservicesRabbitMQ | Estudo de Microsserviços Orientados a Eventos](https://github.com/JulianoGalhardo9/MicroservicesRabbitMQ)**
->
-> **`.NET 9` `C# 13` `RabbitMQ` `AMQP` `Docker`**
->
-> Exploração prática de **Arquitetura Orientada a Eventos (EDA)** com comunicação assíncrona entre microsserviços desacoplados. Implementa pipeline completo produtor/consumidor sobre RabbitMQ, com ênfase em **design async-first (IConnection/IChannel)**, **declaração idempotente de filas** e **serialização binária via protocolo AMQP**.
-
-> **[OrderManagementCQRS | Estudo de CQRS & Clean Architecture](https://github.com/JulianoGalhardo9/OrderManagementCQRS)**
->
-> **`.NET 9` `C# 13` `EF Core` `Dapper` `MediatR` `SQL Server` `Docker`**
->
-> Exploração prática de **CQRS** e **Clean Architecture** com um sistema completo de gerenciamento de pedidos. Pipeline dual-ORM: **Commands** via Entity Framework Core para escritas transacionais e **Queries** via Dapper para leituras de alta performance. Inclui **Rich Domain Models**, **Domain Events**, **FluentValidation** e **tratamento global de exceções** via middlewares customizados.
-
-> **[IdentityMicroservice | Estudo de Autenticação JWT & Clean Architecture](https://github.com/JulianoGalhardo9/jwt-auth-study)**
->
-> **`.NET 9` `C# 13` `JWT` `BCrypt` `EF Core` `FluentValidation`**
->
-> Exploração prática de **Autenticação JWT** e **Clean Architecture** com um sistema completo de gerenciamento de identidade. Pipeline seguro com **Access Tokens** de curta duração e **Rotação de Refresh Tokens** — cada token de refresh é de uso único e imediatamente invalidado após renovação, mitigando riscos de session hijacking. Ênfase em **Rich Domain Models**, **Result Pattern** e **BCrypt** para hashing adaptativo de senhas.
-
----
-
 ## 💻 Tecnologias
 
 **Backend**
@@ -71,7 +49,7 @@ Inglês intermediário | Espanhol intermediário
 **Frontend**
 
 ![TypeScript](https://skillicons.dev/icons?i=typescript)
-![React](https://skillicons.dev/icons?i=react)
+![React](htts://skillicons.dev/icons?i=react)
 ![Tailwind](https://skillicons.dev/icons?i=tailwind)
 
 **Infraestrutura & Versionamento**
